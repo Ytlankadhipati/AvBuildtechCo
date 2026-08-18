@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --font-heading: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --color-brand-navy: #102540;
+  --color-brand-navy-light: #1A365D;
+  --color-brand-navy-dark: #0A1420;
+  --color-accent-gold: #C89B3C;
+  --color-accent-gold-hover: #B0852E;
+}
+
+:root {
+  --brand-navy: #102540;
+  --brand-navy-light: #1A365D;
+  --brand-navy-dark: #0A1420;
+  --accent-gold: #C89B3C;
+  --accent-gold-hover: #B0852E;
+  --bg-page: #FAFAFA;
+  --bg-section: #F2F5F8;
+  --text-main: #2A2F36;
+  --text-muted: #64748B;
+  --border-card: #E2E8F0;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --font-heading: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+}
+
+/* Global Typography & Base */
+html {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FAFAFA;
+  color: #2A2F36;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-display {
+  font-family: var(--font-heading);
+}
+
+/* Container */
+.container-custom {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .container-custom {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* Light Theme Card */
+.bg-card-light {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-card);
+  box-shadow: 0 4px 20px -2px rgba(16, 37, 64, 0.04), 0 2px 6px -1px rgba(16, 37, 64, 0.02);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+  will-change: transform, box-shadow;
+}
+
+.bg-card-light:hover {
+  border-color: rgba(200, 155, 60, 0.4);
+  box-shadow: 0 16px 32px -4px rgba(16, 37, 64, 0.1), 0 4px 12px -2px rgba(16, 37, 64, 0.04);
+  transform: translateY(-5px);
+}
+
+/* Action Buttons */
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.4rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  background-color: var(--accent-gold);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 2px 8px rgba(200, 155, 60, 0.25);
+  text-decoration: none;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.btn-gold:hover {
+  background-color: var(--accent-gold-hover);
+  box-shadow: 0 6px 18px rgba(200, 155, 60, 0.35);
+  transform: scale(1.02) translateY(-1px);
+}
+
+.btn-gold:active {
+  transform: scale(0.98);
+  box-shadow: 0 2px 6px rgba(200, 155, 60, 0.25);
+}
+
+.btn-navy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.4rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  background-color: var(--brand-navy);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 2px 8px rgba(16, 37, 64, 0.15);
+  text-decoration: none;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.btn-navy:hover {
+  background-color: var(--brand-navy-light);
+  box-shadow: 0 6px 18px rgba(16, 37, 64, 0.25);
+  transform: scale(1.02) translateY(-1px);
+}
+
+.btn-navy:active {
+  transform: scale(0.98);
+  box-shadow: 0 2px 6px rgba(16, 37, 64, 0.15);
+}
+
+.btn-outline-navy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.4rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--brand-navy);
+  background-color: #FFFFFF;
+  border: 1.5px solid var(--brand-navy);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+  text-decoration: none;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.btn-outline-navy:hover {
+  background-color: var(--brand-navy);
+  color: #FFFFFF;
+  transform: scale(1.02) translateY(-1px);
+  box-shadow: 0 4px 14px rgba(16, 37, 64, 0.15);
+}
+
+.btn-outline-navy:active {
+  transform: scale(0.98);
+}
+
+/* Card Hover Lift Utility */
+.hover-lift {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+  will-change: transform, box-shadow;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 32px -4px rgba(16, 37, 64, 0.1), 0 4px 12px -2px rgba(16, 37, 64, 0.04);
+}
+
+/* Gradients */
+.text-gradient-gold {
+  background: linear-gradient(135deg, #DFB758 0%, #C89B3C 50%, #9E7422 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-silver {
+  background: linear-gradient(135deg, #E2E8F0 0%, #94A3B8 50%, #64748B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* HUD Tag */
+.hud-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background-color: rgba(200, 155, 60, 0.1);
+  color: #C89B3C;
+  border: 1px solid rgba(200, 155, 60, 0.25);
+}
+
+/* Image Placeholder Box */
+.placeholder-box {
+  background-color: #EEF2F6;
+  border: 2px dashed #CBD5E1;
+  border-radius: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #64748B;
+  padding: 2rem;
+  font-family: var(--font-sans);
+}
