@@ -118,7 +118,7 @@ export default function ServicesGrid({ onOpenQuoteModal }) {
             href="tel:+919936357740"
             className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#C89B3C] hover:underline"
           >
-            <span>Call Our Technical Desk: +91 88088 82417</span>
+            <span>Call Our Technical Desk: +91 99363 57740</span>
             <ArrowUpRight className="w-4 h-4" />
           </a>
         </div>

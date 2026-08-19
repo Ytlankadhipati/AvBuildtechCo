@@ -93,7 +93,7 @@ export default function Footer() {
             <div className="space-y-2.5 text-xs sm:text-sm text-gray-300">
               <a href="tel:+919936357740" className="flex items-start gap-2 hover:text-white transition-colors">
                 <Phone className="w-4 h-4 text-[#C89B3C] shrink-0 mt-0.5" />
-                <span>+91 88088 82417</span>
+                <span>+91 99363 57740</span>
               </a>
               <a href="https://wa.me/919450291020" target="_blank" rel="noreferrer" className="flex items-start gap-2 hover:text-[#25D366] transition-colors">
                 <MessageSquare className="w-4 h-4 text-[#25D366] shrink-0 mt-0.5" />

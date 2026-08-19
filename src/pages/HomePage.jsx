@@ -577,7 +577,7 @@ export default function HomePage() {
               className="inline-flex items-center gap-2 bg-[#1A365D] hover:bg-[#234575] text-white px-6 py-3 rounded-lg text-sm font-semibold transition-colors border border-white/10"
             >
               <Phone className="w-4 h-4 text-[#C89B3C]" />
-              <span>Call: +91 88088 82417</span>
+              <span>Call: +91 99363 57740</span>
             </a>
 
             <a

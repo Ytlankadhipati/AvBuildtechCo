@@ -144,7 +144,7 @@ export default function Navbar() {
                 className="flex items-center justify-center gap-2 text-xs font-semibold text-gray-600 hover:text-[#102540] py-2"
               >
                 <Phone className="w-3.5 h-3.5 text-[#C89B3C]" />
-                <span>Call: +91 88088 82417</span>
+                <span>Call: +91 99363 57740</span>
               </a>
             </div>
           </motion.div>

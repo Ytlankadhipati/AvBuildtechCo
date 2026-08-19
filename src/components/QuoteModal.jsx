@@ -193,7 +193,7 @@ export default function QuoteModal({ isOpen, onClose, initialPackage = 'gold', i
               className="btn-secondary-ghost py-3 px-6 text-sm justify-center gap-2"
             >
               <Phone className="w-4 h-4 text-[#C89B3C]" />
-              <span>Call Direct (+91 88088 82417)</span>
+              <span>Call Direct (+91 99363 57740)</span>
             </a>
           </div>
         </form>

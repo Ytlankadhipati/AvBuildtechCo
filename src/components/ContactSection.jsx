@@ -56,7 +56,7 @@ export default function ContactSection({ onOpenQuoteModal }) {
                   href="tel:+919936357740"
                   className="font-display font-bold text-xl text-white hover:text-[#C89B3C] transition-colors block"
                 >
-                  +91 88088 82417
+                  +91 99363 57740
                 </a>
                 <span className="text-xs text-white/50">Mon – Sat: 9:00 AM – 7:30 PM IST</span>
               </div>
@@ -153,7 +153,7 @@ export default function ContactSection({ onOpenQuoteModal }) {
                     Consultation Request Initiated
                   </h4>
                   <p className="text-sm text-white/70 max-w-md mx-auto">
-                    Your request details have been dispatched to our WhatsApp technical team. You can also call us directly at <strong>+91 88088 82417</strong>.
+                    Your request details have been dispatched to our WhatsApp technical team. You can also call us directly at <strong>+91 99363 57740</strong>.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
