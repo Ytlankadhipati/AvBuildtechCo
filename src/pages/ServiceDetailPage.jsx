@@ -5,6 +5,8 @@ import { servicesData } from '../data/servicesData';
 import { CheckCircle2, ArrowRight, Phone, MessageSquare, ArrowLeft } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, imageReveal, viewportConfig } from '../utils/animations';
 
+import SafeImage from '../components/SafeImage';
+
 export default function ServiceDetailPage() {
   const { slug } = useParams();
   const service = servicesData.find((s) => s.slug === slug);
@@ -101,11 +103,12 @@ export default function ServiceDetailPage() {
             >
               {/* Real Service Image */}
               <div className="rounded-2xl overflow-hidden shadow-md border border-gray-200 aspect-[4/3] bg-gray-100">
-                <img
+                <SafeImage
                   src={service.image}
+                  fallback={service.fallbackImage}
                   alt={service.imageAlt || service.title}
-                  loading="lazy"
                   className="w-full h-full object-cover block"
+                  fetchPriority="high"
                 />
               </div>
 

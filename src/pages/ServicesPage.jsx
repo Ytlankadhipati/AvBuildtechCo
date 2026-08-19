@@ -19,6 +19,7 @@ import {
   CheckCircle2
 } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, viewportConfig } from '../utils/animations';
+import SafeImage from '../components/SafeImage';
 
 const SERVICE_ICONS = {
   'excavation': Pickaxe,
@@ -76,8 +77,9 @@ export default function ServicesPage() {
                 >
                   {/* Service Photo */}
                   <div className="aspect-[16/9] bg-gray-100 overflow-hidden relative">
-                    <img
+                    <SafeImage
                       src={service.image}
+                      fallback={service.fallbackImage}
                       alt={service.imageAlt || service.title}
                       loading="lazy"
                       className="w-full h-full object-cover block group-hover:scale-105 transition-transform duration-500"

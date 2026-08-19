@@ -3,6 +3,9 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Sparkles, CheckCircle2, ArrowRight } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, viewportConfig } from '../utils/animations';
+import interiorModularKitchenImg from '../assets/interior_modular_kitchen.jpg';
+import heroVillaImg from '../assets/hero_architectural_villa.jpg';
+import SafeImage from '../components/SafeImage';
 
 const INTERIOR_OFFERINGS = [
   {
@@ -40,33 +43,39 @@ const INTERIOR_OFFERINGS = [
 const INTERIOR_SHOWCASE_PHOTOS = [
   {
     caption: 'Modular Kitchen with Quartz Countertop',
-    image: 'https://images.unsplash.com/photo-1770135878277-73e589248b43?auto=format&fit=crop&w=1200&q=75',
+    image: interiorModularKitchenImg,
+    fallback: heroVillaImg,
     alt: 'Modern modular kitchen with quartz countertop and soft-close cabinetry'
   },
   {
     caption: 'Master Bedroom Sliding Wardrobe',
-    image: 'https://images.unsplash.com/photo-1786455587877-d8aa522fa799?auto=format&fit=crop&w=1200&q=75',
+    image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=75',
+    fallback: interiorModularKitchenImg,
     alt: 'Custom floor to ceiling sliding bedroom wardrobe with gloss laminate'
   },
   {
     caption: 'Drawing Room Gypsum False Ceiling with LED Cove',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=75',
+    image: heroVillaImg,
+    fallback: interiorModularKitchenImg,
     alt: 'Gypsum false ceiling design with warm ambient LED cove lighting'
   },
   {
     caption: 'Toughened Glass Balcony Railing',
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=75',
+    image: heroVillaImg,
+    fallback: interiorModularKitchenImg,
     alt: 'Toughened architectural glass balcony railing with stainless steel profile'
   },
   {
     caption: 'POP Wall Paneling & TV Console',
     image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=75',
+    fallback: interiorModularKitchenImg,
     alt: 'Modern living room decorative wall paneling and custom TV unit'
   },
   {
-    caption: 'Vanity Counter & Sanitaryware Fitout',
-    image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=75',
-    alt: 'Luxury bathroom vanity counter with chrome fixtures and mirrors'
+    caption: 'Luxury Modular Island & Kitchen Cabinetry',
+    image: interiorModularKitchenImg,
+    fallback: heroVillaImg,
+    alt: 'Luxury modular kitchen island and factory finished cabinetry'
   }
 ];
 
@@ -198,8 +207,9 @@ export default function InteriorPage() {
                 className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col justify-between hover-lift"
               >
                 <div className="aspect-[4/3] bg-gray-100 overflow-hidden">
-                  <img
+                  <SafeImage
                     src={item.image}
+                    fallback={item.fallback}
                     alt={item.alt}
                     loading="lazy"
                     className="w-full h-full object-cover block group-hover:scale-105 transition-transform duration-500"

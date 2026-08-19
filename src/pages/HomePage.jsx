@@ -43,6 +43,7 @@ import {
   viewportConfig,
   smoothEase
 } from '../utils/animations';
+import SafeImage from '../components/SafeImage';
 
 const SERVICE_ICONS = {
   'excavation': Pickaxe,
@@ -430,7 +431,7 @@ export default function HomePage() {
               className="lg:col-span-6"
             >
               <div className="rounded-2xl overflow-hidden shadow-md border border-gray-200 aspect-[4/3] bg-gray-100">
-                <img
+                <SafeImage
                   src={constructionSupervisionImg}
                   alt="Civil site engineers and construction supervisors conducting quality checks"
                   loading="lazy"

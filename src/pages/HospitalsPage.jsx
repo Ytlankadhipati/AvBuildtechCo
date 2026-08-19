@@ -3,6 +3,9 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Hospital, ArrowRight } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, imageReveal, viewportConfig } from '../utils/animations';
+import schoolCampusImg from '../assets/school_campus_infrastructure.jpg';
+import constructionSupervisionImg from '../assets/construction_supervision_quality.jpg';
+import SafeImage from '../components/SafeImage';
 
 export default function HospitalsPage() {
   const hospitalFeatures = [
@@ -101,11 +104,12 @@ export default function HospitalsPage() {
             className="mt-12 max-w-3xl mx-auto"
           >
             <div className="rounded-2xl overflow-hidden shadow-md border border-gray-200 aspect-[16/9] bg-gray-100">
-              <img
-                src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=75"
+              <SafeImage
+                src={schoolCampusImg}
+                fallback={constructionSupervisionImg}
                 alt="Hospital and clinical interior partitioning and healthcare facility construction"
-                loading="lazy"
                 className="w-full h-full object-cover block"
+                fetchPriority="high"
               />
             </div>
           </motion.div>

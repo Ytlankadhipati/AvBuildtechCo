@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { GraduationCap, ArrowRight } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, imageReveal, viewportConfig } from '../utils/animations';
 import schoolCampusImg from '../assets/school_campus_infrastructure.jpg';
+import SafeImage from '../components/SafeImage';
 
 export default function SchoolsPage() {
   const schoolFeatures = [
@@ -102,11 +103,11 @@ export default function SchoolsPage() {
             className="mt-12 max-w-4xl mx-auto"
           >
             <div className="rounded-2xl overflow-hidden shadow-md border border-gray-200 aspect-[16/9] bg-gray-100">
-              <img
+              <SafeImage
                 src={schoolCampusImg}
                 alt="Modern educational school campus and college building infrastructure"
-                loading="lazy"
                 className="w-full h-full object-cover block"
+                fetchPriority="high"
               />
             </div>
           </motion.div>

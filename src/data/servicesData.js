@@ -1,4 +1,11 @@
 import schoolCampusImg from '../assets/school_campus_infrastructure.jpg';
+import excavationImg from '../assets/excavation_earthwork.jpg';
+import staffDeploymentImg from '../assets/construction_supervision_quality.jpg';
+import consultancyImg from '../assets/architectural_blueprint_consultancy.jpg';
+import architecturalDesignImg from '../assets/hero_architectural_villa.jpg';
+import interiorModularKitchenImg from '../assets/interior_modular_kitchen.jpg';
+import craneServicesImg from '../assets/crane_equipment_hoist.jpg';
+import bhumiPujanImg from '../assets/bhumi_pujan_ceremony.jpg';
 
 export const servicesData = [
   {
@@ -7,7 +14,8 @@ export const servicesData = [
     title: 'Land Mining & Excavation',
     shortDesc: 'Hydraulic excavation, site leveling, rock clearing, and foundation trench preparation for plots of all sizes.',
     path: '/services/excavation',
-    image: 'https://images.unsplash.com/photo-1630288214173-a119cf823388?auto=format&fit=crop&w=1200&q=75',
+    image: excavationImg,
+    fallbackImage: staffDeploymentImg,
     imageAlt: 'Hydraulic earthmoving machinery and site excavation for foundation preparation',
     includes: [
       'Site clearing, topsoil removal, and ground leveling',
@@ -22,7 +30,8 @@ export const servicesData = [
     title: 'Building Staff Deployment',
     shortDesc: 'Skilled civil site supervisors, verified masons, bar benders, shuttering carpenters, and construction laborers.',
     path: '/services/staff-deployment',
-    image: 'https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=1200&q=75',
+    image: staffDeploymentImg,
+    fallbackImage: consultancyImg,
     imageAlt: 'Dedicated civil engineers and skilled construction supervisors on active site',
     includes: [
       'Full-time civil site supervision and daily work logging',
@@ -37,7 +46,8 @@ export const servicesData = [
     title: 'Construction Consultancy',
     shortDesc: 'Independent site assessments, Bill of Quantities (BOQ) review, and structural guidance before you break ground.',
     path: '/services/consultancy',
-    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=75',
+    image: consultancyImg,
+    fallbackImage: architecturalDesignImg,
     imageAlt: 'Architectural blueprints and structural engineering consultancy review',
     includes: [
       'Itemized Bill of Quantities (BOQ) preparation and review',
@@ -52,7 +62,8 @@ export const servicesData = [
     title: 'Architectural Design',
     shortDesc: 'Custom residential floor plans, 3D exterior elevations, spatial layouts, and Vastu-compliant drawings.',
     path: '/services/architectural-design',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=75',
+    image: architecturalDesignImg,
+    fallbackImage: consultancyImg,
     imageAlt: 'Modern residential 3D architectural design and exterior elevation layout',
     includes: [
       '2D floor plans optimized for plot dimensions and setbacks',
@@ -68,7 +79,8 @@ export const servicesData = [
     shortDesc: 'Modular kitchens, custom wardrobes, designer false ceilings, POP moldings, and contemporary lighting.',
     path: '/interior',
     isDedicated: true,
-    image: 'https://images.unsplash.com/photo-1770135878277-73e589248b43?auto=format&fit=crop&w=1200&q=75',
+    image: interiorModularKitchenImg,
+    fallbackImage: architecturalDesignImg,
     imageAlt: 'Factory finished modern modular kitchen with quartz island countertop',
     includes: [
       'Factory-finished modular kitchen layout and cabinet planning',
@@ -83,7 +95,8 @@ export const servicesData = [
     title: 'Crane Services',
     shortDesc: 'Mobile crane, boom lift, and builder hoist deployment for heavy girder placement and multi-story material lifts.',
     path: '/services/crane-services',
-    image: 'https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=1200&q=75',
+    image: craneServicesImg,
+    fallbackImage: excavationImg,
     imageAlt: 'Heavy equipment hoist and crane deployment for multi-story construction',
     includes: [
       'Mobile crane deployment for heavy structural elements',
@@ -98,7 +111,8 @@ export const servicesData = [
     title: 'Bhumi Pujan',
     shortDesc: 'Traditional Vedic ground-breaking arrangements, ritual site prep, and auspicious foundation stone laying.',
     path: '/services/bhumi-pujan',
-    image: 'https://images.unsplash.com/photo-1609137144822-4217f22521c7?auto=format&fit=crop&w=1200&q=75',
+    image: bhumiPujanImg,
+    fallbackImage: staffDeploymentImg,
     imageAlt: 'Site preparation and ground clearing for traditional Vedic foundation stone laying',
     includes: [
       'Site clearing and ceremonial pit preparation in Ishanya (North-East) corner',
@@ -113,7 +127,8 @@ export const servicesData = [
     title: 'Modular Kitchen Installation',
     shortDesc: 'Water-resistant marine plywood carcasses, soft-close hardware, granite/quartz countertops, and chimney conduits.',
     path: '/services/modular-kitchen',
-    image: 'https://images.unsplash.com/photo-1770135878277-73e589248b43?auto=format&fit=crop&w=1200&q=75',
+    image: interiorModularKitchenImg,
+    fallbackImage: architecturalDesignImg,
     imageAlt: 'Premium factory assembled modular kitchen with soft-close drawers and quartz countertop',
     includes: [
       'Precision on-site laser measurement and modular cabinet layout',
@@ -128,7 +143,8 @@ export const servicesData = [
     title: 'Solar Installation',
     shortDesc: 'Rooftop on-grid and hybrid solar power setups, galvanized mounting structures, and net-metering preparation.',
     path: '/services/solar-installation',
-    image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1200&q=75',
+    image: architecturalDesignImg,
+    fallbackImage: staffDeploymentImg,
     imageAlt: 'Rooftop on-grid photovoltaic solar panel system installation',
     includes: [
       'Rooftop shadow analysis and panel capacity calculation',
@@ -145,6 +161,7 @@ export const servicesData = [
     path: '/schools',
     isDedicated: true,
     image: schoolCampusImg,
+    fallbackImage: architecturalDesignImg,
     imageAlt: 'Modern educational school campus and college building infrastructure',
     includes: [
       'Large-span classroom structural framing with natural ventilation',
@@ -160,7 +177,8 @@ export const servicesData = [
     shortDesc: 'Clinics, nursing homes, OPD/IPD wards, medical gas pipeline conduits, and clean-finish healthcare interiors.',
     path: '/hospitals',
     isDedicated: true,
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=75',
+    image: schoolCampusImg,
+    fallbackImage: architecturalDesignImg,
     imageAlt: 'Modern healthcare clinic and hospital interior partitioning fitout',
     includes: [
       'Partitioning for consultation rooms, triage, and patient wards',
@@ -175,7 +193,8 @@ export const servicesData = [
     title: 'Material Supply',
     shortDesc: 'Direct procurement of certified cement brands, Fe550 TMT steel rebars, 1st-class kiln bricks, and river sand.',
     path: '/services/material-supply',
-    image: 'https://images.unsplash.com/photo-1722827908823-823af0bd191f?auto=format&fit=crop&w=1200&q=75',
+    image: excavationImg,
+    fallbackImage: staffDeploymentImg,
     imageAlt: 'Direct wholesale certified construction materials, kiln bricks and steel rebars',
     includes: [
       'First-class red clay kiln bricks delivered in bulk',

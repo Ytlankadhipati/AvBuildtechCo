@@ -4,6 +4,15 @@ import { motion } from 'framer-motion';
 import { ArrowRight, MapPin } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, viewportConfig } from '../utils/animations';
 import schoolCampusImg from '../assets/school_campus_infrastructure.jpg';
+import heroVillaWideImg from '../assets/hero_architectural_villa_wide.jpg';
+import heroVillaImg from '../assets/hero_architectural_villa.jpg';
+import interiorModularKitchenImg from '../assets/interior_modular_kitchen.jpg';
+import constructionSupervisionImg from '../assets/construction_supervision_quality.jpg';
+import excavationImg from '../assets/excavation_earthwork.jpg';
+import craneServicesImg from '../assets/crane_equipment_hoist.jpg';
+import bhumiPujanImg from '../assets/bhumi_pujan_ceremony.jpg';
+import consultancyImg from '../assets/architectural_blueprint_consultancy.jpg';
+import SafeImage from '../components/SafeImage';
 
 const CATEGORIES = ['All Projects', 'Residential Elevations', 'Interiors & Kitchens', 'Commercial & Institutional'];
 
@@ -11,17 +20,19 @@ const GALLERY_ITEMS = [
   {
     id: 1,
     category: 'Residential Elevations',
-    title: 'Modern 2-Story Villa Elevation',
+    title: 'Modern 3-Story Luxury Villa',
     location: 'IIM Road, Lucknow',
-    image: 'https://images.unsplash.com/photo-1758448756207-54505680d130?auto=format&fit=crop&w=1200&q=75',
-    alt: 'Modern 2-story luxury residential villa elevation with exterior spotlights'
+    image: heroVillaWideImg,
+    fallback: heroVillaImg,
+    alt: 'Modern luxury residential villa elevation with cantilevered balconies'
   },
   {
     id: 2,
     category: 'Residential Elevations',
     title: 'Contemporary Duplex Residence',
     location: 'Gomti Nagar Extension, Lucknow',
-    image: 'https://images.unsplash.com/photo-1647360690087-6047c4a4be8d?auto=format&fit=crop&w=1200&q=75',
+    image: heroVillaImg,
+    fallback: heroVillaWideImg,
     alt: 'Contemporary architectural duplex residence with clean facade'
   },
   {
@@ -29,24 +40,27 @@ const GALLERY_ITEMS = [
     category: 'Interiors & Kitchens',
     title: 'Modular Kitchen & Quartz Island',
     location: 'Aliganj, Lucknow',
-    image: 'https://images.unsplash.com/photo-1770135878277-73e589248b43?auto=format&fit=crop&w=1200&q=75',
+    image: interiorModularKitchenImg,
+    fallback: heroVillaImg,
     alt: 'Factory-finished modern modular kitchen with quartz island countertop'
   },
   {
     id: 4,
-    category: 'Interiors & Kitchens',
-    title: 'Master Bedroom Wardrobe & LED False Ceiling',
+    category: 'Commercial & Institutional',
+    title: 'Dedicated Site Quality Engineering',
     location: 'Barabanki District',
-    image: 'https://images.unsplash.com/photo-1786455587877-d8aa522fa799?auto=format&fit=crop&w=1200&q=75',
-    alt: 'Floor-to-ceiling bedroom sliding wardrobe and ambient LED false ceiling'
+    image: constructionSupervisionImg,
+    fallback: excavationImg,
+    alt: 'Civil site engineers and supervisors conducting quality checks'
   },
   {
     id: 5,
-    category: 'Residential Elevations',
-    title: 'Turnkey Luxury Villa Handover',
+    category: 'Commercial & Institutional',
+    title: 'Heavy Foundation Earthwork',
     location: 'Sitapur Road, Lucknow',
-    image: 'https://images.unsplash.com/photo-1761347604632-944c4400093a?auto=format&fit=crop&w=1200&q=75',
-    alt: 'Completed luxury residential villa with landscaping and driveway'
+    image: excavationImg,
+    fallback: craneServicesImg,
+    alt: 'Hydraulic excavator foundation trenching and earthwork'
   },
   {
     id: 6,
@@ -54,31 +68,35 @@ const GALLERY_ITEMS = [
     title: 'School Campus & Educational Wing',
     location: 'Hardoi Road, Lucknow',
     image: schoolCampusImg,
+    fallback: heroVillaWideImg,
     alt: 'Modern educational school campus building and contemporary institutional infrastructure'
   },
   {
     id: 7,
-    category: 'Interiors & Kitchens',
-    title: 'Living Room POP Paneling & Cove Lighting',
+    category: 'Commercial & Institutional',
+    title: 'Heavy Crane & Hoist Operations',
     location: 'Indira Nagar, Lucknow',
-    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=75',
-    alt: 'Modern living room decorative wall paneling, false ceiling, and cove lighting'
+    image: craneServicesImg,
+    fallback: excavationImg,
+    alt: 'Heavy mobile crane and material hoist operations'
   },
   {
     id: 8,
     category: 'Commercial & Institutional',
-    title: 'Healthcare Clinic Partitioning Fitout',
+    title: 'Traditional Vedic Bhumi Pujan',
     location: 'Prabhand Nagar, Lucknow',
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=75',
-    alt: 'Hospital and clinic interior consulting rooms and hygienic flooring'
+    image: bhumiPujanImg,
+    fallback: constructionSupervisionImg,
+    alt: 'Traditional Vedic ground-breaking foundation stone ceremony'
   },
   {
     id: 9,
     category: 'Residential Elevations',
-    title: 'Classic Brick & Structural RCC Frame',
+    title: 'Architectural Blueprint & Structural Planning',
     location: 'Barabanki',
-    image: 'https://images.unsplash.com/photo-1722827908823-823af0bd191f?auto=format&fit=crop&w=1200&q=75',
-    alt: 'First-class kiln red brick masonry and structural column framework'
+    image: consultancyImg,
+    fallback: heroVillaImg,
+    alt: 'Architectural floor plans and structural engineering blueprints'
   },
 ];
 
@@ -149,8 +167,9 @@ export default function GalleryPage() {
               >
                 {/* Real Project Image */}
                 <div className="aspect-[4/3] bg-gray-100 overflow-hidden relative">
-                  <img
+                  <SafeImage
                     src={item.image}
+                    fallback={item.fallback}
                     alt={item.alt}
                     loading="lazy"
                     className="w-full h-full object-cover block group-hover:scale-105 transition-transform duration-500"

@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ShieldCheck, Target, HeartHandshake, MapPin, ArrowRight } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, imageReveal, viewportConfig } from '../utils/animations';
+import consultancyImg from '../assets/architectural_blueprint_consultancy.jpg';
+import SafeImage from '../components/SafeImage';
 
 export default function AboutPage() {
   return (
@@ -68,11 +70,11 @@ export default function AboutPage() {
               className="lg:col-span-6"
             >
               <div className="rounded-2xl overflow-hidden shadow-md border border-gray-200 aspect-[4/3] bg-gray-100">
-                <img
-                  src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=75"
+                <SafeImage
+                  src={consultancyImg}
                   alt="AVBUILDTECH engineering and architecture team reviewing construction blueprints"
-                  loading="lazy"
                   className="w-full h-full object-cover block"
+                  fetchPriority="high"
                 />
               </div>
             </motion.div>
