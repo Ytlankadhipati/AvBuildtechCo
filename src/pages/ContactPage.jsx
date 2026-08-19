@@ -83,7 +83,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-[11px] uppercase font-bold text-gray-500 block">Phone (Direct Line)</span>
-                    <a href="tel:+918808882417" className="font-heading font-bold text-lg text-[#102540] hover:text-[#C89B3C]">
+                    <a href="tel:+919936357740" className="font-heading font-bold text-lg text-[#102540] hover:text-[#C89B3C]">
                       +91 88088 82417
                     </a>
                     <span className="text-xs text-gray-500 block mt-0.5">Mon – Sat: 9:00 AM – 7:30 PM IST</span>

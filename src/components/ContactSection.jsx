@@ -16,7 +16,7 @@ export default function ContactSection({ onOpenQuoteModal }) {
   const handleSubmit = (e) => {
     e.preventDefault();
     const msg = `*New Site Consultation Request*\n\n• Name: ${formData.name}\n• Phone: ${formData.phone}\n• City: ${formData.city}\n• Plot Size / Area: ${formData.plotSize || 'Not specified'}\n• Interest: ${formData.serviceInterest}\n• Message: ${formData.message || 'I would like to schedule an on-site structural engineer meeting.'}`;
-    
+
     window.open(`https://wa.me/919450291020?text=${encodeURIComponent(msg)}`, '_blank');
     setSubmitted(true);
   };
@@ -53,7 +53,7 @@ export default function ContactSection({ onOpenQuoteModal }) {
                   Direct Line (Call)
                 </div>
                 <a
-                  href="tel:+918808882417"
+                  href="tel:+919936357740"
                   className="font-display font-bold text-xl text-white hover:text-[#C89B3C] transition-colors block"
                 >
                   +91 88088 82417

@@ -573,7 +573,7 @@ export default function HomePage() {
             </Link>
 
             <a
-              href="tel:+918808882417"
+              href="tel:+919936357740"
               className="inline-flex items-center gap-2 bg-[#1A365D] hover:bg-[#234575] text-white px-6 py-3 rounded-lg text-sm font-semibold transition-colors border border-white/10"
             >
               <Phone className="w-4 h-4 text-[#C89B3C]" />

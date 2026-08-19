@@ -39,9 +39,8 @@ export default function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 left-0 right-0 z-50 bg-white transition-all duration-300 border-b border-gray-200/80 ${
-        scrolled ? 'shadow-md py-3' : 'py-4'
-      }`}
+      className={`sticky top-0 left-0 right-0 z-50 bg-white transition-all duration-300 border-b border-gray-200/80 ${scrolled ? 'shadow-md py-3' : 'py-4'
+        }`}
     >
       <div className="container-custom flex items-center justify-between">
         {/* Brand Logo & Wordmark */}
@@ -69,10 +68,9 @@ export default function Navbar() {
               key={item.name}
               to={item.path}
               className={({ isActive }) =>
-                `text-sm font-medium transition-colors duration-150 relative py-1 ${
-                  isActive
-                    ? 'text-[#102540] font-bold after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-[#C89B3C]'
-                    : 'text-gray-600 hover:text-[#102540]'
+                `text-sm font-medium transition-colors duration-150 relative py-1 ${isActive
+                  ? 'text-[#102540] font-bold after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-[#C89B3C]'
+                  : 'text-gray-600 hover:text-[#102540]'
                 }`
               }
             >
@@ -123,10 +121,9 @@ export default function Navbar() {
                   key={item.name}
                   to={item.path}
                   className={({ isActive }) =>
-                    `text-base font-semibold py-2.5 px-3 rounded-lg transition-colors ${
-                      isActive
-                        ? 'bg-[#F2F5F8] text-[#102540] font-bold text-[#C89B3C]'
-                        : 'text-gray-700 hover:bg-gray-50'
+                    `text-base font-semibold py-2.5 px-3 rounded-lg transition-colors ${isActive
+                      ? 'bg-[#F2F5F8] text-[#102540] font-bold text-[#C89B3C]'
+                      : 'text-gray-700 hover:bg-gray-50'
                     }`
                   }
                 >
@@ -143,7 +140,7 @@ export default function Navbar() {
                 Free Quote
               </Link>
               <a
-                href="tel:+918808882417"
+                href="tel:+919936357740"
                 className="flex items-center justify-center gap-2 text-xs font-semibold text-gray-600 hover:text-[#102540] py-2"
               >
                 <Phone className="w-3.5 h-3.5 text-[#C89B3C]" />

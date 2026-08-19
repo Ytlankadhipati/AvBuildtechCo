@@ -115,7 +115,7 @@ export default function ServicesGrid({ onOpenQuoteModal }) {
             Need a customized contractor or heavy machinery solution for your site?
           </p>
           <a
-            href="tel:+918808882417"
+            href="tel:+919936357740"
             className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#C89B3C] hover:underline"
           >
             <span>Call Our Technical Desk: +91 88088 82417</span>

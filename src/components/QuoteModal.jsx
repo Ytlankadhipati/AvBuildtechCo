@@ -84,8 +84,8 @@ export default function QuoteModal({ isOpen, onClose, initialPackage = 'gold', i
                     type="button"
                     onClick={() => setSelectedPkg(pkg.id)}
                     className={`p-3.5 rounded-xl text-left border transition-all flex flex-col justify-between ${isSelected
-                        ? 'bg-[#183354] border-[#C89B3C] shadow-lg ring-1 ring-[#C89B3C]'
-                        : 'bg-[#0A1420]/60 border-white/10 hover:border-white/20'
+                      ? 'bg-[#183354] border-[#C89B3C] shadow-lg ring-1 ring-[#C89B3C]'
+                      : 'bg-[#0A1420]/60 border-white/10 hover:border-white/20'
                       }`}
                   >
                     <div className="flex items-center justify-between mb-1">
@@ -189,7 +189,7 @@ export default function QuoteModal({ isOpen, onClose, initialPackage = 'gold', i
             </button>
 
             <a
-              href="tel:+918808882417"
+              href="tel:+919936357740"
               className="btn-secondary-ghost py-3 px-6 text-sm justify-center gap-2"
             >
               <Phone className="w-4 h-4 text-[#C89B3C]" />

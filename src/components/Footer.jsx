@@ -91,7 +91,7 @@ export default function Footer() {
               Contact Us
             </h4>
             <div className="space-y-2.5 text-xs sm:text-sm text-gray-300">
-              <a href="tel:+918808882417" className="flex items-start gap-2 hover:text-white transition-colors">
+              <a href="tel:+919936357740" className="flex items-start gap-2 hover:text-white transition-colors">
                 <Phone className="w-4 h-4 text-[#C89B3C] shrink-0 mt-0.5" />
                 <span>+91 88088 82417</span>
               </a>

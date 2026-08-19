@@ -141,7 +141,7 @@ export default function ServiceDetailPage() {
                   </a>
 
                   <a
-                    href="tel:+918808882417"
+                    href="tel:+919936357740"
                     className="flex items-center justify-center gap-2 bg-[#1A365D] hover:bg-[#234575] text-white w-full py-2.5 rounded-lg text-xs font-semibold transition-colors border border-white/10"
                   >
                     <Phone className="w-3.5 h-3.5 text-[#C89B3C]" />
