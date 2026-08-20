@@ -6,6 +6,9 @@ import architecturalDesignImg from '../assets/hero_architectural_villa.jpg';
 import interiorModularKitchenImg from '../assets/interior_modular_kitchen.jpg';
 import craneServicesImg from '../assets/crane_equipment_hoist.jpg';
 import bhumiPujanImg from '../assets/bhumi_pujan_ceremony.jpg';
+import hospitalImg from '../assets/hospital_healthcare_construction.jpg';
+import solarImg from '../assets/solar_rooftop_installation.jpg';
+import materialSupplyImg from '../assets/construction_materials_supply.jpg';
 
 export const servicesData = [
   {
@@ -127,9 +130,9 @@ export const servicesData = [
     title: 'Modular Kitchen Installation',
     shortDesc: 'Water-resistant marine plywood carcasses, soft-close hardware, granite/quartz countertops, and chimney conduits.',
     path: '/services/modular-kitchen',
-    image: interiorModularKitchenImg,
-    fallbackImage: architecturalDesignImg,
-    imageAlt: 'Premium factory assembled modular kitchen with soft-close drawers and quartz countertop',
+    image: consultancyImg,
+    fallbackImage: interiorModularKitchenImg,
+    imageAlt: 'Premium factory assembled modular kitchen design layout and installation planning',
     includes: [
       'Precision on-site laser measurement and modular cabinet layout',
       'BWP / BWR grade marine plywood shutters with acrylic/laminate finish',
@@ -143,9 +146,9 @@ export const servicesData = [
     title: 'Solar Installation',
     shortDesc: 'Rooftop on-grid and hybrid solar power setups, galvanized mounting structures, and net-metering preparation.',
     path: '/services/solar-installation',
-    image: architecturalDesignImg,
+    image: solarImg,
     fallbackImage: staffDeploymentImg,
-    imageAlt: 'Rooftop on-grid photovoltaic solar panel system installation',
+    imageAlt: 'Rooftop on-grid photovoltaic solar panel system installation on residential building',
     includes: [
       'Rooftop shadow analysis and panel capacity calculation',
       'Galvanized steel structure installation on terrace',
@@ -177,9 +180,9 @@ export const servicesData = [
     shortDesc: 'Clinics, nursing homes, OPD/IPD wards, medical gas pipeline conduits, and clean-finish healthcare interiors.',
     path: '/hospitals',
     isDedicated: true,
-    image: schoolCampusImg,
-    fallbackImage: architecturalDesignImg,
-    imageAlt: 'Modern healthcare clinic and hospital interior partitioning fitout',
+    image: hospitalImg,
+    fallbackImage: staffDeploymentImg,
+    imageAlt: 'Modern hospital OPD corridor and clinical interior construction with nursing station',
     includes: [
       'Partitioning for consultation rooms, triage, and patient wards',
       'Concealed routing for medical gas and emergency electrical lines',
@@ -193,9 +196,9 @@ export const servicesData = [
     title: 'Material Supply',
     shortDesc: 'Direct procurement of certified cement brands, Fe550 TMT steel rebars, 1st-class kiln bricks, and river sand.',
     path: '/services/material-supply',
-    image: excavationImg,
-    fallbackImage: staffDeploymentImg,
-    imageAlt: 'Direct wholesale certified construction materials, kiln bricks and steel rebars',
+    image: materialSupplyImg,
+    fallbackImage: excavationImg,
+    imageAlt: 'Direct wholesale certified construction materials yard with kiln bricks, cement bags and TMT steel rebars',
     includes: [
       'First-class red clay kiln bricks delivered in bulk',
       'UltraTech, ACC, and Birla cement grades (PPC / OPC)',

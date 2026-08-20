@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import whiteLogo from '../assets/AVBUILDTECH_logo_white_transparent.png';
+import logo14 from '../assets/14.png';
 import { Phone, Mail, MapPin, MessageSquare, ArrowRight } from 'lucide-react';
 import { servicesData } from '../data/servicesData';
 import { fadeInUp } from '../utils/animations';
@@ -21,7 +21,7 @@ export default function Footer() {
           <div className="lg:col-span-2 flex flex-col gap-4">
             <Link to="/" className="flex items-center gap-3 group focus:outline-none" aria-label="AVBUILDTECH Home">
               <img
-                src={whiteLogo}
+                src={logo14}
                 alt="AVBUILDTECH Logo"
                 className="h-10 md:h-12 w-auto object-contain block"
                 style={{ maxHeight: '48px' }}

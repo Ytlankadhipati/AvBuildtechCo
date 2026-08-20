@@ -1,10 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Sparkles, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Sparkles, ArrowRight } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, viewportConfig } from '../utils/animations';
 import interiorModularKitchenImg from '../assets/interior_modular_kitchen.jpg';
-import heroVillaImg from '../assets/hero_architectural_villa.jpg';
+import masterBedroomImg from '../assets/master_bedroom.jpg';
 import SafeImage from '../components/SafeImage';
 
 const INTERIOR_OFFERINGS = [
@@ -42,40 +42,46 @@ const INTERIOR_OFFERINGS = [
 
 const INTERIOR_SHOWCASE_PHOTOS = [
   {
+    // Modular kitchen — local asset, always correct
     caption: 'Modular Kitchen with Quartz Countertop',
     image: interiorModularKitchenImg,
-    fallback: heroVillaImg,
+    fallback: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=80',
     alt: 'Modern modular kitchen with quartz countertop and soft-close cabinetry'
   },
   {
+    // Walk-in wardrobe / sliding wardrobe interior
     caption: 'Master Bedroom Sliding Wardrobe',
-    image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=75',
+    image: masterBedroomImg,
     fallback: interiorModularKitchenImg,
     alt: 'Custom floor to ceiling sliding bedroom wardrobe with gloss laminate'
   },
   {
+    // Modern living room with LED cove false ceiling
     caption: 'Drawing Room Gypsum False Ceiling with LED Cove',
-    image: heroVillaImg,
+    image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80',
     fallback: interiorModularKitchenImg,
-    alt: 'Gypsum false ceiling design with warm ambient LED cove lighting'
+    alt: 'Gypsum false ceiling design with warm ambient LED cove lighting in drawing room'
   },
   {
+    // Glass staircase / glass balcony railing interior
     caption: 'Toughened Glass Balcony Railing',
-    image: heroVillaImg,
+    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80',
     fallback: interiorModularKitchenImg,
     alt: 'Toughened architectural glass balcony railing with stainless steel profile'
   },
   {
+    // Feature wall / TV console with decorative paneling
     caption: 'POP Wall Paneling & TV Console',
-    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=75',
+    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80',
     fallback: interiorModularKitchenImg,
     alt: 'Modern living room decorative wall paneling and custom TV unit'
   },
   {
-    caption: 'Luxury Modular Island & Kitchen Cabinetry',
-    image: interiorModularKitchenImg,
-    fallback: heroVillaImg,
-    alt: 'Luxury modular kitchen island and factory finished cabinetry'
+    // Luxury bathroom with glass shower and vanity
+    caption: 'Luxury Bathroom & Glass Shower Partition',
+    image: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=80',
+    fallback: interiorModularKitchenImg,
+    alt: 'Luxury bathroom with glass shower partition, wall-hung commode and vanity counter'
   }
 ];
 

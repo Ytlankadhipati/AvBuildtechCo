@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
@@ -45,6 +45,13 @@ import {
 } from '../utils/animations';
 import SafeImage from '../components/SafeImage';
 
+// ─── Hero Statistics ── Edit values here only ─────────────────────────────────
+const HERO_STATS = [
+  { value: 70, suffix: '+', label: 'Projects' },
+  { value: 15, suffix: '+', label: 'Years' },
+  { value: 375, suffix: '+', label: 'Team Members' },
+];
+
 const SERVICE_ICONS = {
   'excavation': Pickaxe,
   'staff-deployment': Users,
@@ -61,6 +68,32 @@ const SERVICE_ICONS = {
 };
 
 export default function HomePage() {
+  // Count-up animation for hero statistics
+  const [statCounts, setStatCounts] = useState(HERO_STATS.map(() => 0));
+
+  useEffect(() => {
+    const timers = HERO_STATS.map((stat, idx) => {
+      const duration = 1600;
+      let rafId;
+      const timer = setTimeout(() => {
+        const start = performance.now();
+        const tick = (now) => {
+          const p = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - p, 3);
+          setStatCounts(prev => {
+            const next = [...prev];
+            next[idx] = Math.floor(eased * stat.value);
+            return next;
+          });
+          if (p < 1) rafId = requestAnimationFrame(tick);
+        };
+        rafId = requestAnimationFrame(tick);
+      }, 600 + idx * 150); // stagger start: 600ms base delay
+      return () => { clearTimeout(timer); cancelAnimationFrame(rafId); };
+    });
+    return () => timers.forEach(cancel => cancel());
+  }, []);
+
   return (
     <div className="bg-[#FAFAFA] text-[#2A2F36]">
       {/* 1. FULL-WIDTH ARCHITECTURAL BACKGROUND HERO */}
@@ -155,6 +188,38 @@ export default function HomePage() {
               <MapPin className="w-4 h-4 text-[#C89B3C] shrink-0" />
               <span>Serving Lucknow • Barabanki • Sitapur • Hardoi</span>
             </motion.div>
+
+            {/* ── Statistics Strip ──────────────────────────────────────────── */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.75, delay: 0.92, ease: smoothEase }}
+              className="w-full pt-5 mt-1 border-t border-white/15"
+              aria-label="Company statistics"
+            >
+              <div className="grid grid-cols-3 gap-3 sm:gap-6 max-w-sm">
+                {HERO_STATS.map((stat, idx) => (
+                  <motion.div
+                    key={stat.label}
+                    initial={{ opacity: 0, y: 16 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.65, delay: 0.95 + idx * 0.12, ease: smoothEase }}
+                    className="flex flex-col items-start gap-0"
+                  >
+                    <span
+                      className="font-heading font-extrabold text-2xl sm:text-3xl leading-none tracking-tight"
+                      style={{ color: '#C89B3C' }}
+                    >
+                      {statCounts[idx]}{stat.suffix}
+                    </span>
+                    <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-widest text-gray-300/70 mt-1">
+                      {stat.label}
+                    </span>
+                  </motion.div>
+                ))}
+              </div>
+            </motion.div>
+            {/* ─────────────────────────────────────────────────────────────── */}
           </div>
         </div>
       </section>

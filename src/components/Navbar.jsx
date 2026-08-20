@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import navyLogo from '../assets/AVBUILDTECH_logo_transparent.png';
+import navyLogo from '../assets/14.png';
 import { Menu, X, Phone, ArrowRight } from 'lucide-react';
 
 export default function Navbar() {
@@ -83,7 +83,7 @@ export default function Navbar() {
         <div className="flex items-center gap-4">
           <Link
             to="/contact"
-            className="btn-gold text-xs sm:text-sm hidden sm:inline-flex items-center gap-1.5"
+            className="btn-gold text-xs sm:text-sm hidden lg:inline-flex items-center gap-1.5"
             id="nav-quote-cta"
           >
             <span>Free Quote</span>
