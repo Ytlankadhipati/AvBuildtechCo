@@ -30,6 +30,7 @@ import { servicesData } from '../data/servicesData';
 import { packagesData } from '../data/packagesData';
 import heroVillaWideImg from '../assets/hero_architectural_villa_wide.jpg';
 import constructionSupervisionImg from '../assets/construction_supervision_quality.jpg';
+import Architectural3DParticles from '../components/Architectural3DParticles';
 import {
   heroBadgeVariant,
   heroHeadlineVariant,
@@ -119,6 +120,9 @@ export default function HomePage() {
 
         {/* Top & Bottom subtle vignettes for smooth edge transitions */}
         <div className="absolute inset-0 z-1 bg-gradient-to-b from-[#070F18]/50 via-transparent to-[#070F18]/70 pointer-events-none" />
+
+        {/* 3D Floating Architectural Wireframe Cubes & Nodes Animation */}
+        <Architectural3DParticles className="z-2" />
 
         {/* Hero Content Overlay */}
         <div className="container-custom relative z-10 py-16 md:py-24 lg:py-28">

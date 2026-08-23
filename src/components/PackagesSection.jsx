@@ -45,11 +45,10 @@ export default function PackagesSection({ onSelectPackage }) {
             return (
               <div
                 key={pkg.id}
-                className={`glass-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between relative transition-all duration-300 ${
-                  isPopular
+                className={`glass-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between relative transition-all duration-300 ${isPopular
                     ? 'border-2 border-[#C89B3C] shadow-2xl bg-[#0F1D2E]/95 lg:-translate-y-2'
                     : 'border border-white/10 hover:border-white/20'
-                }`}
+                  }`}
               >
                 {/* Popular Pill */}
                 {isPopular && (
@@ -155,11 +154,10 @@ export default function PackagesSection({ onSelectPackage }) {
                 <button
                   key={pkg.id}
                   onClick={() => setActiveTab(pkg.id)}
-                  className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all border ${
-                    activeTab === pkg.id
+                  className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all border ${activeTab === pkg.id
                       ? 'bg-[#183354] border-[#C89B3C] text-white shadow-md'
                       : 'bg-[#0A1420] border-white/10 text-white/60 hover:text-white'
-                  }`}
+                    }`}
                 >
                   {pkg.name} (₹{pkg.rate}/sqft)
                 </button>
