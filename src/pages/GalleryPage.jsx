@@ -13,6 +13,7 @@ import craneServicesImg from '../assets/crane_equipment_hoist.jpg';
 import bhumiPujanImg from '../assets/bhumi_pujan_ceremony.jpg';
 import consultancyImg from '../assets/architectural_blueprint_consultancy.jpg';
 import SafeImage from '../components/SafeImage';
+import SEO from '../components/SEO';
 
 const CATEGORIES = ['All Projects', 'Residential Elevations', 'Interiors & Kitchens', 'Commercial & Institutional'];
 
@@ -109,6 +110,16 @@ export default function GalleryPage() {
 
   return (
     <div className="bg-[#FAFAFA] text-[#2A2F36]">
+      <SEO
+        title="Completed Residential & Commercial Projects | AVBUILDTECH Lucknow"
+        description="Explore AVBUILDTECH's photo gallery of residential villas, modern modular kitchens, and institutional construction across Lucknow, Barabanki & Sitapur."
+        canonicalPath="/gallery"
+        keywords="construction gallery Lucknow, modern house elevation photos, modular kitchen design pictures, turnkey project photos Lucknow"
+        breadcrumbs={[
+          { name: 'Home', item: '/' },
+          { name: 'Project Gallery', item: '/gallery' }
+        ]}
+      />
       {/* Header */}
       <section className="py-14 md:py-20 bg-[#F2F5F8] border-b border-gray-200">
         <motion.div

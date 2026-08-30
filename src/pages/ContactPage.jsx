@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Phone, Mail, MapPin, MessageSquare, Send, CheckCircle2, AlertCircle } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, viewportConfig } from '../utils/animations';
+import SEO, { BASE_LOCAL_BUSINESS_SCHEMA } from '../components/SEO';
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -44,6 +45,17 @@ export default function ContactPage() {
 
   return (
     <div className="bg-[#FAFAFA] text-[#2A2F36]">
+      <SEO
+        title="Contact Civil Engineers & Builders in Lucknow | AVBUILDTECH"
+        description="Get in touch with AVBUILDTECH for turnkey home construction quotes, site inspections & architectural guidance in Lucknow, Barabanki & Sitapur. Contact us now!"
+        canonicalPath="/contact"
+        keywords="contact AVBUILDTECH, civil engineers Lucknow, construction quotes Lucknow, builder office IIM road, site consultation Lucknow"
+        breadcrumbs={[
+          { name: 'Home', item: '/' },
+          { name: 'Contact Us', item: '/contact' }
+        ]}
+        schema={BASE_LOCAL_BUSINESS_SCHEMA}
+      />
       {/* Header */}
       <section className="py-14 md:py-20 bg-[#F2F5F8] border-b border-gray-200">
         <motion.div

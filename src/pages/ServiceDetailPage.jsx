@@ -6,6 +6,7 @@ import { CheckCircle2, ArrowRight, Phone, MessageSquare, ArrowLeft } from 'lucid
 import { fadeInUp, containerVariants, itemVariants, imageReveal, viewportConfig } from '../utils/animations';
 
 import SafeImage from '../components/SafeImage';
+import SEO from '../components/SEO';
 
 export default function ServiceDetailPage() {
   const { slug } = useParams();
@@ -19,6 +20,11 @@ export default function ServiceDetailPage() {
   if (!service) {
     return (
       <div className="py-20 text-center container-custom">
+        <SEO
+          title="Service Not Found | AVBUILDTECH Lucknow"
+          description="The requested construction service could not be located. Explore AVBUILDTECH's full civil engineering and interior design services in Lucknow."
+          canonicalPath="/services"
+        />
         <h2 className="text-2xl font-bold text-[#102540] mb-4">Service Not Found</h2>
         <p className="text-gray-600 mb-6">The service requested could not be located.</p>
         <Link to="/services" className="btn-navy">
@@ -29,8 +35,43 @@ export default function ServiceDetailPage() {
     );
   }
 
+  const serviceSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: service.title,
+    description: service.shortDesc,
+    provider: {
+      '@type': 'LocalBusiness',
+      name: 'AVBUILDTECH',
+      telephone: '+919936357740',
+      url: 'https://avbuildtech.in'
+    },
+    areaServed: [
+      { '@type': 'City', name: 'Lucknow' },
+      { '@type': 'AdministrativeArea', name: 'Barabanki' },
+      { '@type': 'AdministrativeArea', name: 'Sitapur' },
+      { '@type': 'AdministrativeArea', name: 'Hardoi' }
+    ]
+  };
+
+  const seoTitle = `${service.title} in Lucknow | AVBUILDTECH`;
+  const seoDescription = `${service.shortDesc} Professional civil engineering execution in Lucknow, Barabanki & Sitapur. Contact AVBUILDTECH for custom estimates.`;
+
   return (
     <div className="bg-[#FAFAFA] text-[#2A2F36]">
+      <SEO
+        title={seoTitle}
+        description={seoDescription}
+        canonicalPath={`/services/${service.slug}`}
+        keywords={`${service.title}, ${service.title} Lucknow, AVBUILDTECH services, civil contractors Lucknow, construction Barabanki Sitapur`}
+        ogType="article"
+        breadcrumbs={[
+          { name: 'Home', item: '/' },
+          { name: 'Services', item: '/services' },
+          { name: service.title, item: `/services/${service.slug}` }
+        ]}
+        schema={serviceSchema}
+      />
       {/* Breadcrumb & Header */}
       <section className="py-12 md:py-16 bg-[#F2F5F8] border-b border-gray-200">
         <motion.div

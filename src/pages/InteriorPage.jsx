@@ -6,6 +6,7 @@ import { fadeInUp, containerVariants, itemVariants, viewportConfig } from '../ut
 import interiorModularKitchenImg from '../assets/interior_modular_kitchen.jpg';
 import masterBedroomImg from '../assets/master_bedroom.jpg';
 import SafeImage from '../components/SafeImage';
+import SEO from '../components/SEO';
 
 const INTERIOR_OFFERINGS = [
   {
@@ -88,6 +89,16 @@ const INTERIOR_SHOWCASE_PHOTOS = [
 export default function InteriorPage() {
   return (
     <div className="bg-[#FAFAFA] text-[#2A2F36]">
+      <SEO
+        title="Modern Interior Design & Modular Kitchens in Lucknow | AVBUILDTECH"
+        description="Bespoke turnkey interior design in Lucknow: factory modular kitchens, master wardrobes, gypsum false ceilings & POP paneling. Schedule your design consultation."
+        canonicalPath="/interior"
+        keywords="interior design Lucknow, modular kitchen Lucknow, false ceiling contractors, bedroom wardrobes, turnkey home interiors Lucknow"
+        breadcrumbs={[
+          { name: 'Home', item: '/' },
+          { name: 'Interior Design', item: '/interior' }
+        ]}
+      />
       {/* Header */}
       <section className="py-14 md:py-20 bg-[#F2F5F8] border-b border-gray-200">
         <motion.div

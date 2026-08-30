@@ -5,6 +5,7 @@ import { GraduationCap, ArrowRight } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, imageReveal, viewportConfig } from '../utils/animations';
 import schoolCampusImg from '../assets/school_campus_infrastructure.jpg';
 import SafeImage from '../components/SafeImage';
+import SEO from '../components/SEO';
 
 export default function SchoolsPage() {
   const schoolFeatures = [
@@ -36,6 +37,16 @@ export default function SchoolsPage() {
 
   return (
     <div className="bg-[#FAFAFA] text-[#2A2F36]">
+      <SEO
+        title="School Construction Contractors in Lucknow, Barabanki & Sitapur | AVBUILDTECH"
+        description="Expert institutional and school building construction in Lucknow. Classroom wings, laboratory blocks, campus boundary walls & sports grounds. Contact our team."
+        canonicalPath="/schools"
+        keywords="school construction Lucknow, institutional contractors Lucknow, educational building construction, college campus builders, Barabanki school contractors"
+        breadcrumbs={[
+          { name: 'Home', item: '/' },
+          { name: 'School Construction', item: '/schools' }
+        ]}
+      />
       {/* Header */}
       <section className="py-14 md:py-20 bg-[#F2F5F8] border-b border-gray-200">
         <motion.div

@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, viewportConfig } from '../utils/animations';
 import SafeImage from '../components/SafeImage';
+import SEO from '../components/SEO';
 
 const SERVICE_ICONS = {
   'excavation': Pickaxe,
@@ -39,6 +40,16 @@ const SERVICE_ICONS = {
 export default function ServicesPage() {
   return (
     <div className="bg-[#FAFAFA] text-[#2A2F36]">
+      <SEO
+        title="Civil Construction & Engineering Services in Lucknow | AVBUILDTECH"
+        description="Explore AVBUILDTECH's 12+ construction services in Lucknow: architectural design, excavation, crane service, modular kitchen, solar rooftop & institutional building."
+        canonicalPath="/services"
+        keywords="construction services Lucknow, architectural design, earthwork excavation, crane rental Lucknow, modular kitchen, solar installation, building contractors"
+        breadcrumbs={[
+          { name: 'Home', item: '/' },
+          { name: 'Services', item: '/services' }
+        ]}
+      />
       {/* Header */}
       <section className="py-14 md:py-20 bg-[#F2F5F8] border-b border-gray-200">
         <motion.div

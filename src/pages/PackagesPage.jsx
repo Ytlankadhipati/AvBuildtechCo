@@ -5,6 +5,7 @@ import { packagesData } from '../data/packagesData';
 import { specsCategories, specsData } from '../data/specsData';
 import { CheckCircle2, ArrowRight, Calculator, Sparkles, Star, Search, Filter } from 'lucide-react';
 import { fadeInUp, containerVariants, itemVariants, viewportConfig } from '../utils/animations';
+import SEO from '../components/SEO';
 
 export default function PackagesPage() {
   const [calculatorSqft, setCalculatorSqft] = useState(1500);
@@ -33,6 +34,16 @@ export default function PackagesPage() {
 
   return (
     <div className="bg-[#FAFAFA] text-[#2A2F36]">
+      <SEO
+        title="Silver, Gold & Diamond Construction Packages | AVBUILDTECH"
+        description="Transparent house construction packages in Lucknow starting ₹1,199/sqft. Compare Silver, Gold & Diamond specifications with live cost calculator. View rates!"
+        canonicalPath="/packages"
+        keywords="construction packages Lucknow, house construction cost per sqft, building rates Lucknow, Silver Gold Diamond package, construction cost calculator"
+        breadcrumbs={[
+          { name: 'Home', item: '/' },
+          { name: 'Packages & Rates', item: '/packages' }
+        ]}
+      />
       {/* Header */}
       <section className="py-14 md:py-20 bg-[#F2F5F8] border-b border-gray-200">
         <motion.div

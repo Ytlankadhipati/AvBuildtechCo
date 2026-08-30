@@ -44,6 +44,7 @@ import {
   viewportConfig,
   smoothEase
 } from '../utils/animations';
+import SEO, { BASE_LOCAL_BUSINESS_SCHEMA } from '../components/SEO';
 import SafeImage from '../components/SafeImage';
 
 // ─── Hero Statistics ── Edit values here only ─────────────────────────────────
@@ -97,6 +98,13 @@ export default function HomePage() {
 
   return (
     <div className="bg-[#FAFAFA] text-[#2A2F36]">
+      <SEO
+        title="Turnkey Home Construction & Interiors in Lucknow | AVBUILDTECH"
+        description="Leading turnkey house construction and interior design company in Lucknow, Barabanki & Sitapur. Transparent packages from ₹1,199/sqft. Book free site review!"
+        canonicalPath="/"
+        keywords="AVBUILDTECH, construction company Lucknow, turnkey home builders Lucknow, house construction contractors Lucknow, interior design Lucknow, modular kitchen, building packages"
+        schema={BASE_LOCAL_BUSINESS_SCHEMA}
+      />
       {/* 1. FULL-WIDTH ARCHITECTURAL BACKGROUND HERO */}
       <section className="relative min-h-[82vh] lg:min-h-[88vh] flex items-center bg-[#070F18] text-white overflow-hidden">
         {/* Full-width Background Architectural Image with Subtle Scale Animation */}

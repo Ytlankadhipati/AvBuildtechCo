@@ -5,10 +5,22 @@ import { ShieldCheck, Target, HeartHandshake, MapPin, ArrowRight } from 'lucide-
 import { fadeInUp, containerVariants, itemVariants, imageReveal, viewportConfig } from '../utils/animations';
 import consultancyImg from '../assets/architectural_blueprint_consultancy.jpg';
 import SafeImage from '../components/SafeImage';
+import SEO, { BASE_LOCAL_BUSINESS_SCHEMA } from '../components/SEO';
 
 export default function AboutPage() {
   return (
     <div className="bg-[#FAFAFA] text-[#2A2F36]">
+      <SEO
+        title="About AVBUILDTECH | Top Building Contractors in Lucknow"
+        description="Discover AVBUILDTECH's mission, civil engineering standards, and turnkey construction packages in Lucknow, Barabanki & Sitapur. Build with transparent pricing."
+        canonicalPath="/about"
+        keywords="about AVBUILDTECH, construction company Lucknow, civil contractors Lucknow, turnkey house builders, building contractors IIM Road"
+        breadcrumbs={[
+          { name: 'Home', item: '/' },
+          { name: 'About Us', item: '/about' }
+        ]}
+        schema={BASE_LOCAL_BUSINESS_SCHEMA}
+      />
       {/* Page Header */}
       <section className="py-14 md:py-20 bg-[#F2F5F8] border-b border-gray-200">
         <motion.div

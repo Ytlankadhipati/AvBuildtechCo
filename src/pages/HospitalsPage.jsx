@@ -6,6 +6,7 @@ import { fadeInUp, containerVariants, itemVariants, imageReveal, viewportConfig 
 import hospitalImg from '../assets/hospital_healthcare_construction.jpg';
 import constructionSupervisionImg from '../assets/construction_supervision_quality.jpg';
 import SafeImage from '../components/SafeImage';
+import SEO from '../components/SEO';
 
 export default function HospitalsPage() {
   const hospitalFeatures = [
@@ -37,6 +38,16 @@ export default function HospitalsPage() {
 
   return (
     <div className="bg-[#FAFAFA] text-[#2A2F36]">
+      <SEO
+        title="Hospital & Healthcare Facility Construction | AVBUILDTECH Lucknow"
+        description="Specialized hospital, clinic & healthcare facility construction in Lucknow. Cleanroom finishes, medical gas conduits, OPD wards & ramps. Request a project proposal."
+        canonicalPath="/hospitals"
+        keywords="hospital construction Lucknow, healthcare infrastructure contractors, clinic builders Lucknow, nursing home construction, medical civil contractors"
+        breadcrumbs={[
+          { name: 'Home', item: '/' },
+          { name: 'Hospital Construction', item: '/hospitals' }
+        ]}
+      />
       {/* Header */}
       <section className="py-14 md:py-20 bg-[#F2F5F8] border-b border-gray-200">
         <motion.div
